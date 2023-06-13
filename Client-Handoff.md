@@ -1,0 +1,1 @@
+This is where we describe how we hand the project to the client.
