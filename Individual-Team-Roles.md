@@ -11,3 +11,5 @@ When it has been indicated that I worked in a certain role, this is what it mean
 - Database Developer: This is what I did
 
 - Cloud Developer: This is what I did
+
+- Testing
