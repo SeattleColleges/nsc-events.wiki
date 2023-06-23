@@ -1,1 +1,0 @@
-This is how we will ask the team to submit their work.
