@@ -4,7 +4,7 @@
 
 # Git Branch Naming Convention
 
-- `<category>-<issue id>-<brief name>-<part #>
+- `<category>-<issue id>-<brief name>-<part #>`
 - `feature-4-event-processing-01`
 
 ## Category
